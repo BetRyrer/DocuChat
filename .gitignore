@@ -1,0 +1,19 @@
+# Environnement
+.env
+backend/.env
+frontend/.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Base de données locale
+*.db
+
+# Frontend
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
