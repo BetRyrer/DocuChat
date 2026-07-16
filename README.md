@@ -2,6 +2,19 @@
 
 Application web permettant d'uploader un document (PDF ou texte), d'en obtenir un résumé structuré, puis de poser des questions sur son contenu — le tout propulsé par l'IA générative de Google (Gemini).
 
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColorWhite" alt="Vite" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+</p>
+
 ## Fonctionnalités
 
 - Upload de documents `.pdf` ou `.txt` (extraction automatique du texte)
@@ -14,7 +27,7 @@ Application web permettant d'uploader un document (PDF ou texte), d'en obtenir u
 | Côté | Technologies |
 |---|---|
 | **Backend** | Python, FastAPI, SQLAlchemy, SQLite, pypdf, google-genai (Gemini) |
-| **Frontend** | React, TypeScript, Vite, Tailwind CSS, react-markdown |
+| **Frontend** | React, TypeScript, HTML5, Vite, Tailwind CSS, react-markdown |
 | **Infra** | Docker, Docker Compose |
 
 ## Structure du projet
